@@ -3,7 +3,7 @@
 
 package:
   name: r-atsa
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2e9236b10f073cf8f8730302f88f0ef6ca95ba84be48b0e601ac5de6e3baf3cf
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
